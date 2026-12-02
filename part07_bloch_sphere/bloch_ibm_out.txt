@@ -1,0 +1,5 @@
+backend: ibm_fez  job: dc5he8anj2vs73dlgvlg
+qubit in X, 1000 shots: {'0': 759, '1': 241}   <X> = +0.518
+qubit in Y, 1000 shots: {'0': 772, '1': 228}   <Y> = +0.544
+qubit in Z, 1000 shots: {'0': 731, '1': 269}   <Z> = +0.462
+real Bloch arrow = (+0.518, +0.544, +0.462)  length 0.882  purity (1+L^2)/2 = 0.889

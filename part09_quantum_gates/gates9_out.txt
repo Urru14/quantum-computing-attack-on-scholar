@@ -1,0 +1,36 @@
+qiskit 2.6.2 aer 0.18.4
+A  U U^dagger = I and det U
+   X: max|UU+ - I| = 0.0e+00   det = -1.0000+0.0000j   |det| = 1.0000
+   Y: max|UU+ - I| = 0.0e+00   det = -1.0000+0.0000j   |det| = 1.0000
+   Z: max|UU+ - I| = 0.0e+00   det = -1.0000+0.0000j   |det| = 1.0000
+   H: max|UU+ - I| = 2.2e-16   det = -1.0000+0.0000j   |det| = 1.0000
+   S: max|UU+ - I| = 0.0e+00   det = +0.0000+1.0000j   |det| = 1.0000
+   T: max|UU+ - I| = 0.0e+00   det = +0.7071+0.7071j   |det| = 1.0000
+B  actions
+   X|0> = [+0.0000+0.0000j, +1.0000+0.0000j]   X|1> = [+1.0000+0.0000j, +0.0000+0.0000j]
+   Y|0> = [+0.0000+0.0000j, +0.0000+1.0000j]   Y|1> = [+0.0000-1.0000j, +0.0000+0.0000j]
+   Z|0> = [+1.0000+0.0000j, +0.0000+0.0000j]   Z|1> = [+0.0000+0.0000j, -1.0000+0.0000j]
+   H|0> = [+0.7071+0.0000j, +0.7071+0.0000j]   H|1> = [+0.7071+0.0000j, -0.7071+0.0000j]
+   H^2 = I: max diff 2.2e-16   (H^2 - X max 1.0, so H is not sqrt(NOT))
+   real sqrt(NOT) = 1/2[[1+i,1-i],[1-i,1+i]]: (SX)^2 = X max diff 0.0e+00; qiskit SXGate same: 0.0e+00
+C  H on every qubit: equal superposition = random number 0..2^n-1
+   H(x)H|00> amplitudes: [0.5, 0.5, 0.5, 0.5]
+   3 qubits, 8000 shots, counts for 0..7: [1003, 970, 1030, 1000, 1031, 1008, 988, 970]   chi^2 = 3.88 (7 dof, 95% limit 14.07)
+   first 12 random numbers: [4, 4, 7, 6, 4, 4, 7, 0, 0, 6, 5, 2]
+D  rotations and phase gates
+   Rx(1.0): formula vs qiskit max diff 0.0e+00
+   Ry(1.0): formula vs qiskit max diff 0.0e+00
+   Rz(1.0): formula vs qiskit max diff 0.0e+00
+   e^(i phi/2) Rz(phi) = diag(1, e^(i phi)), phi=1.0: max diff 2.6e-17
+   phi=2pi: Rz = [[-1.0, 0.0], [0.0, -1.0]]   P = [[1.0, 0.0], [0.0, 1.0]]
+   S = P(pi/2) diff 6.1e-17   T = P(pi/4) diff 1.1e-16
+   T^2 = S diff 2.2e-16   S^2 = Z diff 0.0e+00   T^8 = I diff 8.9e-16
+   S+ = diag(1, -0.0000-1.0000j)   T+ = diag(1, +0.7071-0.7071j)   (e^(-i pi/4) = +0.7071-0.7071j)
+   S S+ = I diff 0.0e+00   T T+ = I diff 1.6e-16
+E  global phase: Rz(phi) and P(phi) on |+>, phi = 1.0
+   Bloch arrow Rz: [0.5403, 0.8415, -0.0]   P: [0.5403, 0.8415, -0.0]
+F  X is not a universal NOT
+   psi (60,45) arrow [0.6124, 0.6124, 0.5]   X psi [0.6124, -0.6124, -0.5]   opposite [-0.6124, -0.6124, -0.5]
+   |<opp|X psi>|^2 = 0.6250 (1 would mean X psi is the opposite)   |<opp|psi>|^2 = 3.1e-33
+   X|+> = |+>: arrow [1.0, 0.0, 0.0] (the opposite of |+> is |->: [-1, 0, 0])
+   sim, X after the (60,45) state, 1000 shots: X: 800/200 -> +0.600,  Y: 196/804 -> -0.608,  Z: 255/745 -> -0.490

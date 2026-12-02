@@ -1,0 +1,23 @@
+psi = (1, 2)/sqrt5   rho = |psi><psi| =
+ [[1. 2.]
+ [2. 4.]]  / 5
+<sigma_x> = <psi|X|psi> = 0.8    Tr(rho X) = 0.8
+|+><+| = [[1.0, 1.0], [1.0, 1.0]] /2    <sigma_z> = Tr(rho Z) = 0.0
+Tr(rho) = 1.0   rho^dagger = rho : True   eigenvalues: [0. 1.]
+|+><+|                           P(0) = 0.50   <X> = 1.00   purity Tr(rho^2) = 1.00
+mixture 1/2|0><0| + 1/2|1><1|    P(0) = 0.50   <X> = 0.00   purity Tr(rho^2) = 0.50
+X-basis, 1000 shots:  |+>  -> {'+': 1000, '-': 0}    mixture -> {'+': 511, '-': 489}
+rho(B00) = |B00><B00| =
+ [[1. 0. 0. 1.]
+ [0. 0. 0. 0.]
+ [0. 0. 0. 0.]
+ [1. 0. 0. 1.]]  / 2      purity = 1.0
+rho_1 = Tr_2(rho) = [[0.5, 0.0], [0.0, 0.5]] = I/2    purity = 0.5
+half of a Bell pair: <X> = 0.0  <Y> = 0.0  <Z> = 0.0
+Ex 1:  <sigma_z> = Tr(rho Z) = -0.6    (1 - 4)/5
+|0><0| = [[1.0, 0.0], [0.0, 0.0]]   (a projector)
+0.9|0><0| + 0.1|1><1|:  purity = 0.82   P(0) = 0.9
+product |+>(x)|0>:  rho_1 = [[0.5, 0.5], [0.5, 0.5]]   purity = 1.0  -> pure, not entangled
+measurement with rho:  P(0) = Tr(M0 rho) for B00's half = 0.5
+|-><-| = [[1.0, -1.0], [-1.0, 1.0]] /2    1/2|+><+| + 1/2|-><-| = [[0.5, 0.0], [0.0, 0.5]]  = I/2 (same as the 0/1 coin)
+rho(B00) diagonal: P(00), P(01), P(10), P(11) = [0.5, 0.0, 0.0, 0.5]

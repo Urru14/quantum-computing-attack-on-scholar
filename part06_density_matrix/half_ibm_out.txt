@@ -1,0 +1,4 @@
+backend: ibm_fez  job: dc3u3oinj2vs73dj0t20
+qubit A in X, 1000 shots: {'0': 486, '1': 514}   <X> = -0.028
+qubit A in Y, 1000 shots: {'0': 496, '1': 504}   <Y> = -0.008
+qubit A in Z, 1000 shots: {'0': 520, '1': 480}   <Z> = +0.040

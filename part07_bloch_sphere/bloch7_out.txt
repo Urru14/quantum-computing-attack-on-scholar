@@ -1,0 +1,14 @@
+qiskit 2.6.2 aer 0.18.4
+state theta=60 phi=45: psi = [0.8660, 0.3536+0.3536j]
+n = (0.6124, 0.6124, 0.5000)  |n| = 1.0000
+max |psi><psi| - (I + n.sigma)/2| = 1.1e-16
+purity Tr(rho^2) = 1.0000
+mixed 0.9|0><0|+0.1|1><1|: a = (0.00, 0.00, 0.80)  |a| = 0.80  purity = 0.82  (1+|a|^2)/2 = 0.82
+mixed coin machine I/2: a = (0.00, 0.00, 0.00)  |a| = 0.00  purity = 0.50  (1+|a|^2)/2 = 0.50
+S.n eigenvalues (units hbar/2): [-1.  1.]  +eigvec = [0.8660, 0.3536+0.3536j]  |<eig|psi>| = 1.000000
+antipode overlap |<psi(+)|psi(-)>| = 5.6e-17
+global phase: <psi|H|psi> = 0.7866+0.0000j, with e^(0.7i): 0.7866+0.0000j
+tomography X: {'0': 800, '1': 200}  <X> = +0.600
+tomography Y: {'0': 800, '1': 200}  <Y> = +0.600
+tomography Z: {'0': 752, '1': 248}  <Z> = +0.504
+measured Bloch vector = (+0.600, +0.600, +0.504)  length 0.987  exact (0.612, 0.612, 0.500)
